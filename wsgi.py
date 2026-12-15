@@ -1,0 +1,10 @@
+"""Gunicorn / SocketIO WSGI entrypoint."""
+
+from app import create_app
+
+app = create_app()
+
+if __name__ == "__main__":
+    from app.extensions import socketio
+
+    socketio.run(app, host="0.0.0.0", port=5000, debug=False, allow_unsafe_werkzeug=True)

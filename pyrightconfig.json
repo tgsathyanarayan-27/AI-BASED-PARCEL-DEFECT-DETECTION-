@@ -1,0 +1,9 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.14",
+  "pythonPlatform": "Windows",
+  "extraPaths": ["."],
+  "include": ["app", "ml", "pipeline", "tests", "wsgi.py"],
+  "exclude": [".venv", "**/__pycache__", "storage", "runs"]
+}
